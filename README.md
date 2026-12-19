@@ -1,13 +1,16 @@
 # translator
 
-A small command-line translator built on
-[deep-translator](https://pypi.org/project/deep-translator/). It translates
-text passed on the command line, or `.txt` files, using Google, MyMemory or
-Pons.
+A command-line tool that translates text and `.txt` files from the terminal using Google, MyMemory or Pons.
+
+[![CI](https://github.com/kleinpanic/translator/actions/workflows/ci.yml/badge.svg)](https://github.com/kleinpanic/translator/actions/workflows/ci.yml)
+
+It is built on [deep-translator](https://pypi.org/project/deep-translator/) and
+translates text passed on the command line, or the contents of `.txt` files,
+using Google, MyMemory or Pons.
 
 ## Install
 
-Requires Python 3.10+ with the `venv` module.
+Requires Python 3.11+ with the `venv` module.
 
 ```sh
 ./build/install.sh
@@ -57,3 +60,7 @@ venv/bin/pip-audit -r build/requirements.txt --ignore-vuln PYSEC-2022-252
 ```
 
 The same checks run in GitHub Actions (`.github/workflows/ci.yml`).
+
+## License
+
+Released under the GNU General Public License v3.0. See [LICENSE](LICENSE).
